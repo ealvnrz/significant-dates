@@ -4294,15 +4294,12 @@
     - label: "Invited session proposals"
       types: [proposal]
       date: 2027-02-21
-      tentative: true
     - label: "Travel award application"
       types: [funding]
       date: 2027-02-21
-      tentative: true
     - label: "Abstract submission"
       types: [submission]
       date: 2027-03-07
-      tentative: true
     - label: "Accepted-author registration"
       types: [registration]
       date: 2027-04-25
@@ -4311,7 +4308,7 @@
       types: [registration]
       date: 2027-05-23
       tentative: true
-  note: "The listed deadlines omit the year; 2027 is inferred from this edition. Early fees apply before May 24, so May 23 is the inferred last eligible day. The main-page submission deadlines were reconfirmed on November 30, 2026, but the registration page returned an access challenge, so its early-fee cutoff remains unverified."
+  note: "The organiser's October 30 announcement explicitly confirms the 2027 year for session proposals, travel awards and abstracts. The April 25 author-registration date omits the year; 2027 is inferred. Early registration is advertised as May 24 in that announcement, while the previously checked fee page said before May 24; May 23 is retained as the tentative last eligible day. The registration page returned an access challenge on November 30, so this discrepancy remains unresolved."
   checked: 2026-11-30
   source: "https://isf.forecasters.org/"
 
