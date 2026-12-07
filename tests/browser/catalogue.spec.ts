@@ -11,7 +11,7 @@ test.beforeEach(async ({ page, javaScriptEnabled }) => {
 test('unknown and unannounced information are distinct from closed submissions and open registration', async ({ page }) => {
   await page.goto('/');
   await expect(page.locator('#f-search')).toBeVisible();
-  await expect(page.locator('#conf-eva-2027 [data-next-deadline]')).toHaveText('No deadline information recorded');
+  await expect(page.locator('#conf-cmm-probability-school-2027 [data-next-deadline]')).toHaveText('No deadline information recorded');
   await expect(page.locator('#conf-bnp15-2027 [data-next-deadline]')).toHaveText('Dates not yet announced');
   await page.locator('#f-search').fill('COBAL');
   await page.locator('#f-deadline-type').selectOption('submission');
@@ -92,7 +92,7 @@ test.describe('without JavaScript', () => {
       await summary.press('Space');
       await expect(details).not.toHaveAttribute('open', '');
       await expect(details.locator('.r-deadlines')).toBeHidden();
-      await expect(page.locator('#conf-eva-2027 [data-next-deadline]')).toHaveText('No deadline information recorded');
+      await expect(page.locator('#conf-cmm-probability-school-2027 [data-next-deadline]')).toHaveText('No deadline information recorded');
       await expect(page.locator('#conf-bnp15-2027 [data-next-deadline]')).toHaveText('Dates not yet announced');
     });
   }

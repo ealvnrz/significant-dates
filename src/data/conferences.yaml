@@ -35,10 +35,10 @@
   deadlines:
     - label: "Minisymposium proposals (extended)"
       types: [proposal]
-      date: 2026-12-02
+      date: 2026-12-15
     - label: "Contributed lecture, poster and minisymposium abstracts"
       types: [submission]
-      date: 2026-12-02
+      date: 2026-12-15
     - label: "Travel support application"
       types: [funding]
       date: 2027-03-03
@@ -48,7 +48,7 @@
     - label: "Hotel reservation"
       types: [housing]
       date: 2027-05-10
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.siam.org/conferences-events/siam-conferences/gs27/"
 
 - id: spatial-statistics-2027
@@ -77,7 +77,7 @@
     - label: "Early-bird / author registration"
       types: [registration]
       date: 2027-04-23
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.elsevier.com/events/conferences/all/spatial-statistics"
 
 - id: envstat-2027
@@ -98,7 +98,7 @@
   note: "The organisers state that abstract submission, registration and programme information will be announced later."
   deadlineStatus: not-announced
   deadlines: []
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://boku.ac.at/en/nwnr/stat/conferences-and-events/envstat27"
 
 - id: geoenv-2027
@@ -127,7 +127,7 @@
     - label: "Author registration"
       types: [registration]
       date: 2027-04-18
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://2027.geoenvia.org/"
 
 - id: geoenv-30th-anniversary-2026
@@ -180,7 +180,7 @@
       types: [registration]
       date: 2026-10-31
   note: "The conference runs December 7-9; the AME school, short courses and workshops follow on December 10-11."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.amestad.mx/lacsc-ties-envibayes-envrasa-2026"
 
 - id: envibayes-inla-workshop-2027
@@ -207,7 +207,7 @@
     - label: "Early-bird registration"
       types: [registration]
       date: 2027-02-26
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://envibayesinla.github.io/workshop2027/"
 
 - id: iamg-2027
@@ -236,7 +236,7 @@
     - label: "Early registration / presenter registration"
       types: [registration]
       date: 2027-05-17
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.iamgconferences.org/iamg2027/dates.php"
 
 - id: isec-2027
@@ -262,7 +262,7 @@
     - label: "Early-bird registration (extended)"
       types: [registration]
       date: 2026-10-15
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://statisticalecology.org/registration/"
 
 - id: graspa-2027
@@ -290,7 +290,7 @@
       types: [submission]
       date: 2027-01-22
   note: "The current call gives January 22, 2027 for contributed abstracts, replacing the previously listed January 31 deadline."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://graspa.sis-statistica.it/events/graspa-2027-conference/"
 
 - id: eva-2027
@@ -308,10 +308,13 @@
   format: "in-person" # format inferred
   topics: [environmental, probability]
   description: "15th biennial conference on extreme value theory and applications, at HEC Montréal; satellite courses on July 3–4."
-  deadlineStatus: unknown
-  deadlines: []
-  checked: 2026-11-30
-  source: "https://hecsciencesdecision.github.io/eva2027/"
+  deadlineStatus: published
+  deadlines:
+    - label: "Abstract submission"
+      types: [submission]
+      date: 2027-03-31
+  checked: 2026-12-07
+  source: "https://forms.gle/B71fvMvvwcsrK1gi8"
 
 - id: sdsc-2026-new-york
   name: "Spatial Data Science Conference 2026 New York"
@@ -370,7 +373,7 @@
       types: [housing]
       date: 2027-01-15
   note: "Abstract, session and workshop deadlines omit the year; 2026 is inferred from the February 2027 meeting."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.aag.org/events/aag2027/"
 
 # ============================ Bayesian / computational ============================
@@ -401,7 +404,7 @@
     - label: "Early-bird registration"
       types: [registration]
       date: 2026-11-10
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://cobalebeb2027.softaliza.com.br/"
 
 - id: bayescomp-2027
@@ -430,7 +433,7 @@
     - label: "Poster abstracts"
       types: [submission]
       date: 2027-01-03
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://bayescomp2027.org/"
 
 - id: bayescomp-2027-mirror
@@ -453,7 +456,7 @@
     - label: "Submission"
       types: [submission]
       date: 2026-11-30
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://sites.google.com/view/bayescomp27mirror/home"
 
 - id: bnp15-2027
@@ -474,7 +477,7 @@
   note: "Contributed-talk submissions are open. The conference page says key dates, deadlines and registration details will be announced later; no submission closing date is recorded."
   deadlineStatus: not-announced
   deadlines: []
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://bnp15.github.io/"
 
 - id: cfe-cmstatistics-2026
@@ -513,7 +516,7 @@
       types: [registration]
       date: 2026-11-16
   note: "The organiser lists last-minute registration rates after November 16; this fee cutoff is not a final registration closing date."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.cmstatistics.org/CFECMStatistics2026/important_dates.php"
 
 - id: ecosta-2027
@@ -554,7 +557,7 @@
     - label: "Late registration"
       types: [registration]
       date: 2027-06-15
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.cmstatistics.org/EcoSta2027/important_dates.php"
 
 # ============================ Major general meetings ============================
@@ -609,7 +612,7 @@
     - label: "Late registration"
       types: [registration]
       date: 2027-08-12
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://ww2.amstat.org/meetings/jsm/2027/conferenceinfo.cfm"
 
 - id: isi-wsc-2027
@@ -641,7 +644,7 @@
     - label: "Early-bird registration"
       types: [registration]
       date: 2027-03-12
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.isi-next.org/conferences/isi-wsc2027/key-dates/"
 
 - id: enar-2027
@@ -674,7 +677,7 @@
       types: [housing]
       date: 2027-02-12
   note: "Contributed abstract submissions are closed. ENAR gives October 29, 2026, while the IMS calendar lists November 2; the organiser's deadline is retained. General registration is open, with no final closing date published."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.enar.org/registration-details"
 
 - id: wnar-ims-2027
@@ -713,7 +716,7 @@
       types: [housing]
       date: 2027-05-21
   note: "Registration fees and additional dates are still to be announced."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://wnar.org/wnar2027"
 
 - id: rss-2027
@@ -766,7 +769,7 @@
       date: 2027-07-26
       tentative: true
   note: "Session and workshop proposals are closed. The former call gave November 20, while the organiser guide gives November 21, 2026; the earlier date is retained as tentative. Invited abstracts, contributed submissions and registration fee cutoffs omit the year; 2027 is inferred. Higher registration fees apply after July 26; that date is not the registration closing date."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://rss.org.uk/training-events/conference-2027/submit-a-talk-or-poster/"
 
 - id: ssc-2027
@@ -791,7 +794,7 @@
       types: [registration]
       date: 2027-04-11
       tentative: true
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://ssc.ca/en/meetings/annual/2027-ssc-annual-meeting-quebec/ssc-2027-important-dates-and-deadlines"
 
 - id: iwsm-2027
@@ -829,7 +832,7 @@
       date: 2027-07-16
       tentative: true
   note: "The short course takes place on July 18; conference sessions run July 19–23, 2027. Registration fee cutoffs omit the year; 2027 is inferred. Further registration and travel-award information is still to be announced."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://iwsm2027.com/call_for_papers/call_for_papers.html"
 
 - id: spa-2027
@@ -847,10 +850,19 @@
   format: "in-person" # format inferred
   topics: [probability]
   description: "Bernoulli Society conference on stochastic processes, hosted by Monash University."
-  deadlineStatus: unknown
-  deadlines: []
-  checked: 2026-11-30
-  source: "https://www.spa2027.org/"
+  deadlineStatus: published
+  deadlines:
+    - label: "Contributed session proposals and individual abstracts"
+      types: [proposal, submission]
+      date: 2027-04-13
+    - label: "Early-bird / presenter registration"
+      types: [registration]
+      date: 2027-05-07
+    - label: "Accommodation booking"
+      types: [housing]
+      date: 2027-06-01
+  checked: 2026-12-07
+  source: "https://www.spa2027.org/registration"
 
 - id: aasc-2026
   name: "Australasian Applied Statistics Conference 2026"
@@ -1002,10 +1014,16 @@
   format: "in-person" # format inferred (venue: Faculty of Mathematics, Campus San Joaquín)
   topics: [spatial, spatio-temporal]
   description: "Latin American meeting on spatial, temporal and spatio-temporal statistical modelling, with keynote and invited talks, at the Faculty of Mathematics, Pontificia Universidad Católica de Chile, San Joaquín Campus."
-  deadlineStatus: unknown
-  deadlines: [] # no submission or registration dates published yet
-  checked: 2026-11-30
-  source: "https://metma.mat.uc.cl/venue"
+  deadlineStatus: published
+  deadlines:
+    - label: "Abstract submission"
+      types: [submission]
+      date: 2027-06-15
+    - label: "Early registration"
+      types: [registration]
+      date: 2027-06-30
+  checked: 2026-12-07
+  source: "https://metma.mat.uc.cl/call-for-papers"
 
 - id: pisa-2027
   name: "Probability in South America 2027"
@@ -1031,7 +1049,7 @@
     - label: "Registration"
       types: [registration]
       date: 2026-12-18
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://pisa.mat.uc.cl/"
 
 - id: cmm-probability-school-2027
@@ -1052,7 +1070,7 @@
   note: "Registration includes a financial-support request option; no closing date is recorded."
   deadlineStatus: unknown
   deadlines: []
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://eventos.cmm.uchile.cl/escuelappe2027/"
 
 # ============================ Asia, Africa, Oceania, Europe ============================
@@ -1083,7 +1101,7 @@
     - label: "Extended registration"
       types: [registration]
       date: 2027-01-31
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://sites.google.com/view/robstat27"
 
 - id: iasc-ars-2026
@@ -1116,7 +1134,7 @@
       types: [registration]
       date: 2026-11-15
   note: "November 15 is the online regular-registration deadline; the organiser also lists onsite registration rates."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://iasc-ars2026.icdi.cmu.ac.th/IASC_ARS"
 
 - id: isps-2026
@@ -1143,7 +1161,7 @@
       types: [registration]
       date: 2026-11-15
   note: "The society brochure gives November 15 for abstract submission with early fees; the host's important-dates page still lists the general abstract deadline as TBA."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://isps.org.in/wp-content/uploads/2026/07/ISPS-2026-Conference_Brochure-and-Competitions.pdf"
 
 - id: kss-winter-2026
@@ -1171,16 +1189,15 @@
       types: [submission]
       date: 2026-10-11
       tentative: true
-    - label: "Pre-registration"
+    - label: "Pre-registration (extended)"
       types: [registration]
-      date: 2026-11-22
-      tentative: true
+      date: 2026-11-29
     - label: "Final poster file for judging"
       types: [submission]
       date: 2026-12-13
       tentative: true
-  checked: 2026-11-30
-  source: "https://kss.or.kr/board/notice/article/284650"
+  checked: 2026-12-07
+  source: "https://kss.or.kr/board/notice/article/287701"
 
 - id: iisa-2026
   name: "2026 Annual Conference of the International Indian Statistical Association"
@@ -1211,7 +1228,7 @@
     - label: "Student paper / poster competition"
       types: [submission, funding]
       date: 2026-08-31
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.intindstat.org/conference2026/index"
 
 - id: ims-aprm-2028
@@ -1231,7 +1248,7 @@
   description: "Eighth Asia Pacific Rim Meeting of the Institute of Mathematical Statistics, held at BEXCO in Busan."
   deadlineStatus: unknown
   deadlines: []
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://imstat.org/meetings-calendar/2028-ims-asia-pacific-rim-meeting/"
 
 - id: bernoulli-ims-wc-2028
@@ -1252,7 +1269,7 @@
   deadlineStatus: not-announced
   deadlines: []  # all submission and registration dates listed as TBA
   note: "The official important-dates table lists submission and registration deadlines as TBA."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://wc2028.com"
 
 
@@ -1367,7 +1384,7 @@
       date: 2026-11-15
       tentative: true  # the award notice omits the year; 2026 inferred
   note: "The Women in Data Science NZ award is for women presenting at NZSA for the first time or returning after at least five years. Registration is now closed according to the organiser."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.stats.org.nz/nzsa2026/index.php"
 
 - id: jscs-40-2026
@@ -1396,7 +1413,7 @@
     - label: "Standard registration"
       types: [registration]
       date: 2026-11-30
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://jscs-sympo40anniv.ywstat.jp/"
 
 
@@ -1428,7 +1445,7 @@
       types: [registration]
       date: 2027-05-03
   note: "Registration fees increase on April 10, 2027; April 9 is the inferred last day at the lower rate."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://jds2027.sciencesconf.org/page/calendrier?lang=fr"
 
 - id: sis-2027
@@ -1449,7 +1466,7 @@
   deadlineStatus: unknown
   deadlines: []  # no call for papers published yet
   note: "Both the society calendar and the conference website give June 16–18, 2027, replacing the previously listed June 15 start."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://new.sis-statistica.it/event/convegno-intermedio-sis-2027-2/"
 
 - id: iscb-2027
@@ -1475,7 +1492,7 @@
     - label: "Abstract submission"
       types: [submission]
       date: 2027-02-21
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://iscb2027.info/registration-contact/"
 
 - id: ems-2027
@@ -1483,20 +1500,20 @@
   acronym: "EMS 2027"
   start: 2027-08-23
   end: 2027-08-27
-  city: "Warwick"  # University of Warwick campus (on the edge of Coventry); coordinates are for the campus
+  city: "Coventry"  # University of Warwick; coordinates are for the campus
   country: "United Kingdom"
   countryCode: "GB"
   region: "Europe"
   lat: 52.38
   lon: -1.56
-  url: "https://www.bernoullisociety.org/organization/erc/ems"  # no dedicated EMS 2027 website yet
+  url: "https://www.ems27.uk/"
   format: "in-person"  # format inferred
   topics: [general, probability]
   description: "European meeting of the Bernoulli Society's European Regional Committee, covering statistics and probability."
   deadlineStatus: unknown
   deadlines: []
-  checked: 2026-11-30
-  source: "https://www.bernoullisociety.org/meetings"
+  checked: 2026-12-07
+  source: "https://www.ems27.uk/"
 
 - id: dagstat-2028
   name: "8th DAGStat Conference (with the 74th Biometric Colloquium)"
@@ -1515,7 +1532,7 @@
   description: "Triennial joint conference of the German statistical societies in the DAGStat consortium, incorporating the annual Biometric Colloquium of the IBS German Region."
   deadlineStatus: unknown
   deadlines: []
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.biometrische-gesellschaft.de/"
 
 - id: ibc-2028
@@ -1536,7 +1553,7 @@
   deadlineStatus: unknown
   deadlines: []
   note: "The IBS confirms Basel and the meeting dates; Congress Centre Basel is still listed as a pending venue."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.biometricsociety.org/meetings/conferences"
 
 # ============================ Europe: national and regional meetings ============================
@@ -1645,7 +1662,7 @@
     - label: "Registration for inclusion in the programme"
       types: [registration]
       date: 2027-05-15
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://emr2027.fmi.uni-sofia.bg/Home.html"
 
 - id: sysorm-2027
@@ -1666,7 +1683,7 @@
   deadlineStatus: not-announced
   deadlines: []
   note: "The official call-for-papers page states that submission information is to be announced."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://sites.google.com/view/6thsysorm/call-for-papers"
 
 - id: roes-2027
@@ -1689,7 +1706,10 @@
     - label: "Invited / topic-contributed session and short-course proposals"
       types: [proposal]
       date: 2026-12-11
-  checked: 2026-11-30
+    - label: "Abstract submission"
+      types: [submission]
+      date: 2027-02-26
+  checked: 2026-12-07
   source: "https://roes2027.org/key-dates"
 
 - id: ibsdr-preclinical-workshop-2026
@@ -1784,7 +1804,7 @@
     - label: "Early-bird registration"
       types: [registration]
       date: 2026-12-31
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://biometrisches-kolloquium-2027.de"
 
 - id: bayst-2027
@@ -1812,7 +1832,7 @@
       types: [funding]
       date: 2027-02-01
   note: "Poster submissions are closed; the former September 20 date is no longer shown on the official page. Attendance is limited to invited speakers and accepted poster presenters."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://sites.google.com/view/bayst2027"
 
 - id: biostat-2027
@@ -1839,7 +1859,7 @@
     - label: "Registration form and regular fee"
       types: [registration]
       date: 2027-07-01
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.hbmd.hr/registration-2027"
 
 - id: dssr-2027
@@ -1871,7 +1891,7 @@
     - label: "Standard registration"
       types: [registration]
       date: 2027-02-03
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://dssr2027.unimib.it/important-dates"
 
 - id: smea-2027
@@ -1891,12 +1911,12 @@
   description: "Conference of the SMEA group (Statistical Measurement for Economic Analysis) of the Italian Statistical Society."
   deadlineStatus: unknown
   deadlines: []
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://new.sis-statistica.it/event/convegno-smea-2027/"
 
 - id: itacosm-2027
-  name: "ITACOSM 2027 - ITAlian COnference on Survey Methodology"
-  acronym: "ITACOSM 2027"
+  name: "ITACOSM-IASS 2027 - ITAlian COnference on Survey Methodology"
+  acronym: "ITACOSM-IASS 2027"
   start: 2027-06-29
   end: 2027-07-02
   city: "Cremona"
@@ -1909,11 +1929,23 @@
   format: "in-person"            # format inferred
   topics: [general]
   description: "Biennial international conference on survey sampling methodology of the S2G group of the Italian Statistical Society."
-  deadlineStatus: not-announced
-  deadlines: []
-  note: "The official conference website states that the call for papers, programme and registration details will be published in the coming months."
-  checked: 2026-11-30
-  source: "https://itacosm.github.io/2027/index.html"
+  deadlineStatus: published
+  deadlines:
+    - label: "Contributed abstracts"
+      types: [submission]
+      date: 2027-03-31
+    - label: "Invited abstracts"
+      types: [submission]
+      date: 2027-05-15
+    - label: "Early registration"
+      types: [registration]
+      date: 2027-05-15
+    - label: "Conference and short-course registration"
+      types: [registration]
+      date: 2027-06-18
+  note: "Registration is not open yet; fees and the registration link will be published later. Submission and registration closing dates are confirmed."
+  checked: 2026-12-07
+  source: "https://itacosm.github.io/2027/important-dates.html"
 
 - id: sisbayes-2027
   name: "Convegno SISbayes 2027"
@@ -1932,7 +1964,7 @@
   description: "Meeting of SISbayes, the Bayesian statistics group of the Italian Statistical Society."
   deadlineStatus: unknown
   deadlines: []
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://new.sis-statistica.it/event/convegno-sisbayes-2027/"
 
 - id: cladag-2027
@@ -1953,7 +1985,7 @@
   deadlineStatus: not-announced
   deadlines: []
   note: "The official Call for Papers and Fees and Registration pages both state that details are to be announced."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://cladag.sis-statistica.it/meetings/cladag-2027/"
 
 - id: ies-2027
@@ -1973,7 +2005,7 @@
   description: "13th conference of the SVQS group (Statistics for the Evaluation and Quality of Services) of the Italian Statistical Society, held at the University of Salento."
   deadlineStatus: unknown
   deadlines: []
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://conference.unisalento.it/event/15/"
 
 - id: jornadas-r-2026
@@ -2098,7 +2130,7 @@
       types: [registration]
       date: 2027-05-14
   note: "Pre-conference courses run June 14–15; the main meeting runs June 15–17, 2027."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://holleland.github.io/NSM27/"
 
 - id: eurandom-apq-2026
@@ -2150,7 +2182,7 @@
     - label: "Registration (subject to capacity)"
       types: [registration]
       date: 2027-02-10
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.eurandom.tue.nl/event/yes2027/"
 
 - id: eurandom-pgm-2027
@@ -2170,9 +2202,9 @@
   description: "EURANDOM workshop on theory, methods and applications of probabilistic graphical models, with poster presentations by junior researchers."
   deadlineStatus: published
   deadlines:
-    - label: "Poster presentation registration"
+    - label: "Poster presentation registration (extended)"
       types: [registration]
-      date: 2026-12-01
+      date: 2027-01-08
     - label: "Travel grant applications (unconfirmed)"
       types: [funding]
       date: 2026-12-01
@@ -2184,7 +2216,7 @@
       types: [registration]
       date: 2027-04-02
   note: "The current official page no longer mentions travel grants. The previously listed December 1 funding deadline is retained as tentative pending clarification; poster and registration deadlines are confirmed."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.eurandom.tue.nl/event/probabilistic-graphical-models-2/"
 
 - id: yep-xxi-2027
@@ -2202,10 +2234,15 @@
   format: "in-person"            # format inferred
   topics: [probability]
   description: "21st Young European Probabilists workshop at EURANDOM on random graph dynamics and processes on graphs, with talks and mini-courses."
-  deadlineStatus: unknown
-  deadlines: []
-  note: "The detailed event page was password-protected when reviewed on November 30, 2026. The public EURANDOM calendar still lists a June 21 start, but the end date and participation details could not be reconfirmed; the last fully checked date is retained."
-  checked: 2026-11-23
+  deadlineStatus: published
+  deadlines:
+    - label: "Poster abstract (14 days before the meeting)"
+      types: [submission]
+      date: 2027-06-07
+    - label: "Registration (subject to capacity)"
+      types: [registration]
+      date: 2027-06-11
+  checked: 2026-12-07
   source: "https://www.eurandom.tue.nl/event/yep-xxi-dynamics-of-and-on-graphs/"
 
 - id: agrostat-2026
@@ -2318,7 +2355,7 @@
     - label: "Registration"
       types: [registration]
       date: 2027-03-01
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://mascotnum2027.sciencesconf.org/"
 
 - id: isbs-2026
@@ -2448,7 +2485,7 @@
       types: [registration]
       date: 2026-12-15
       tentative: true
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://sites.google.com/view/ims-icsds2026/registration"
 
 - id: biostatnet-women-workshop-2026
@@ -2498,7 +2535,7 @@
     - label: "Registration closes"
       types: [registration]
       date: 2026-12-23
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://eventos.adeit.es/event_detail/154055/section/70164/important-dates.html"
 
 # ============================ North America ============================
@@ -2599,7 +2636,7 @@
     - label: "Registration"
       types: [registration]
       date: 2027-01-11
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://community.amstat.org/discussion/announcement-7th-statistical-practice-in-cancer-conference-spcc-feb-12-13-2027-tampa-call-for-abstracts"
 
 - id: imsi-generative-modeling-2026
@@ -3006,7 +3043,7 @@
       date: 2026-12-01
       tentative: true
   note: "The fee schedule gives December 7–9 for the conference and December 10–11 for short courses. Other pages give inconsistent overall date ranges and retain 2025 poster deadlines; the 2026 poster deadline is unverified."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.deming-conference.org/programs/2026-program/"
 
 - id: ichps-2027
@@ -3041,7 +3078,7 @@
     - label: "Online registration"
       types: [registration]
       date: 2027-01-15
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://ww2.amstat.org/meetings/ichps/2027/registration.cfm"
 
 - id: statbolic-2027
@@ -3075,7 +3112,7 @@
       types: [registration]
       date: 2027-02-05
   note: "The ASA calendar entry remains on hold and lists February 22 only; the organiser website confirms February 22–23, 2027, with registration open. The discrepancy remains unresolved."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://community.amstat.org/statbolic/home"
 
 - id: ssp-2027
@@ -3096,7 +3133,7 @@
   deadlineStatus: not-announced
   deadlines: []
   note: "The preliminary official announcement says registration, funding and poster deadlines will be posted when available. Tutorials are planned for March 17."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.stevenheilman.org/ssp2027.html"
 
 - id: cots-2027
@@ -3119,11 +3156,13 @@
     - label: "Early registration"
       types: [registration]
       date: 2027-02-19
+    - label: "Poster abstracts"
+      types: [submission]
+      date: 2027-03-01
     - label: "Registration and dinner registration close"
       types: [registration]
       date: 2027-04-01
-  note: "Poster abstract submissions close in March 2027; the exact day has not been announced."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://smu-sds.github.io/COTS2027/"
 
 - id: sdss-2027
@@ -3143,9 +3182,9 @@
   description: "American Statistical Association symposium for statisticians, data scientists and computer scientists analysing and visualising complex data."
   deadlineStatus: published
   deadlines:
-    - label: "Refereed abstract submission"
+    - label: "Refereed abstract submission (extended)"
       types: [submission]
-      date: 2026-11-30
+      date: 2026-12-06
     - label: "Panel proposals"
       types: [proposal]
       date: 2026-12-10
@@ -3158,7 +3197,7 @@
     - label: "Housing reservations"
       types: [housing]
       date: 2027-03-30
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://ww2.amstat.org/meetings/sdss/2027/conferenceinfo.cfm"
 
 - id: mbsw-2027
@@ -3179,7 +3218,7 @@
   deadlineStatus: unknown
   deadlines: []
   note: "The abstract page gives March 31 without identifying the edition; that date has not been assigned to 2027."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://mbswonline.com/"
 
 - id: lids-2027
@@ -3199,7 +3238,7 @@
   description: "Conference of the ASA Lifetime Data Science Section on survival, event-history and reliability data analysis."
   deadlineStatus: unknown
   deadlines: []
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://community.amstat.org/lids/events/2027lids-conf"
 
 - id: icsa-2027
@@ -3235,7 +3274,7 @@
       types: [submission]
       date: 2027-05-15
   note: "Account registration is not open yet; submission and early-bird registration deadlines have been announced."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://symposium2027.icsa.org/"
 
 - id: ncb-2027
@@ -3260,7 +3299,7 @@
       date: 2027-03-30
       tentative: true
   note: "Registration is scheduled to open in January 2027. The early-bird cutoff is given as March 30 without a year; 2027 is inferred. The abstract page currently provides no submission deadline."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://community.amstat.org/biop/events/ncb/registration"
 
 - id: jrc-2027
@@ -3281,7 +3320,7 @@
   deadlineStatus: not-announced
   deadlines: []                  # all deadlines TBA on the site
   note: "Submission and early-registration deadlines are listed as TBA. The short course is on June 21; conference sessions run June 22–24, 2027."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://jointresearchconference.github.io/2027/"
 
 - id: cancots-2027
@@ -3301,7 +3340,7 @@
   description: "Participant-driven conference on statistics and data science education, organised with the Statistical Society of Canada and hosted by the University of Toronto."
   deadlineStatus: unknown
   deadlines: []
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://ssc.ca/en/node/18645"
 
 - id: fields-e-value-2027
@@ -3321,7 +3360,7 @@
   description: "Open Fields Institute workshop on e-values, anytime-valid inference and game-theoretic statistics."
   deadlineStatus: unknown
   deadlines: []
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.fields.utoronto.ca/activities/27-28/e-value"
 
 - id: risw-2027
@@ -3343,9 +3382,30 @@
   deadlines:
     - label: "Parallel session and short course proposals"
       types: [proposal]
-      date: 2027-01-04
-  checked: 2026-11-30
-  source: "https://ww2.amstat.org/meetings/risw/2027/"
+      date: 2027-01-06
+    - label: "Roundtable proposals"
+      types: [proposal]
+      date: 2027-03-29
+    - label: "Speed and poster proposals"
+      types: [submission]
+      date: 2027-04-07
+    - label: "Session and abstract editing"
+      types: [submission]
+      date: 2027-04-21
+    - label: "Student travel grant applications"
+      types: [funding]
+      date: 2027-07-07
+    - label: "Early registration"
+      types: [registration]
+      date: 2027-08-11
+    - label: "Best Poster Award submissions"
+      types: [submission]
+      date: 2027-08-11
+    - label: "Hotel reservations"
+      types: [housing]
+      date: 2027-08-25
+  checked: 2026-12-07
+  source: "https://ww2.amstat.org/meetings/risw/2027/submitaproposal.cfm"
 
 # ============================ Latin America and Africa ============================
 # Added 2026-10-02 (research by area).
@@ -3373,7 +3433,7 @@
     - label: "Early registration"
       types: [registration]
       date: 2027-03-26
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://xxemr.softaliza.com.br/"
 
 - id: wesab-ufv-2026
@@ -3479,7 +3539,7 @@
       types: [submission]
       date: 2026-11-15
   note: "The organisers confirm December 12, 2026; the IMS calendar lists the broader December 11–12 workshop window. The submission calendar is labelled indicative, while the camera-ready deadline is explicitly stated in the author instructions. Accepted papers are non-archival."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://tai-eval.github.io/"
 
 - id: ism-heterogeneity-survival-2026
@@ -3613,7 +3673,7 @@
     - label: "Nursery-place requests"
       types: [other]
       date: 2027-02-15
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://forms.gle/u9Sy3PoHcUbmKFs8A"
 
 - id: kss-bayesian-autumn-2026
@@ -3688,7 +3748,7 @@
       types: [registration]
       date: 2026-12-10
   note: "Conference sessions take place on December 19, 21 and 22, 2026; there is no conference session on December 20."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.icaapsp2026.com/"
 
 - id: wombat-2026
@@ -3729,7 +3789,7 @@
   description: "Biennial regional conference of the International Biometric Society Australasian Region (IBS-AR)."
   deadlineStatus: unknown
   deadlines: []
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.biometricsociety.org.au/conferences.html"
 
 - id: csat-2026
@@ -3787,7 +3847,7 @@
       types: [registration]
       date: 2026-11-23
   note: "Events take place in Taipei and Taichung; the Feng Chia University workshop in Taichung runs December 16–17."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www3.stat.sinica.edu.tw/swt2026/"  # poster deadline from https://www3.stat.sinica.edu.tw/2026ci/
 
 - id: mtps-2026
@@ -3813,7 +3873,7 @@
     - label: "Registration"
       types: [registration]
       date: 2026-11-30
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://sites.google.com/view/mtps-2026/registration"
 
 - id: ssca-navstat-2027
@@ -3843,7 +3903,7 @@
       types: [registration]
       date: 2027-01-31
   note: "The current host website and SSCA announcement place the meeting in Jammu. The older Solan brochure has been superseded for the venue and deadlines."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://ggmconferences.in/"
 
 - id: jscs-symposium-40-2026
@@ -3927,7 +3987,7 @@
     - label: "Registration"
       types: [registration]
       date: 2026-11-15
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://sites.google.com/stat.nycu.edu.tw/nstcstat2027/index"
 
 - id: rims-probability-symposium-2026
@@ -3960,7 +4020,7 @@
       date: 2026-11-27
       tentative: true
   note: "No deadline applies to attendance without a talk. Nursery, talk, travel-support and abstract dates are stated without a year; 2026 is inferred from the meeting edition."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://sites.google.com/view/2026-probability-symposium/"
 
 # ============================ International series: methodology ============================
@@ -3983,7 +4043,7 @@
   note: "Registration is free and compulsory. Funding is available for UK research students, early-career researchers and caring costs; no closing dates are recorded."
   deadlineStatus: unknown
   deadlines: []
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://manchester-stein.github.io/registration.html"
 
 - id: mcm-2027
@@ -4001,11 +4061,14 @@
   format: "in-person" # format inferred (University of Passau)
   topics: [computational, probability, bayesian]
   description: "Biennial conference on stochastic simulation and Monte Carlo methods, including MCMC, sequential and quasi-Monte Carlo, uncertainty quantification and statistical learning."
-  deadlineStatus: not-announced
-  deadlines: []
-  note: "The official abstracts and registration pages both state that details are to be determined."
-  checked: 2026-11-30
-  source: "https://tmgron.github.io/MCM2027/"
+  deadlineStatus: published
+  deadlines:
+    - label: "Special session proposals"
+      types: [proposal]
+      date: 2027-01-31
+  note: "Special-session proposals have a confirmed deadline. Individual abstract and registration details are still to be determined."
+  checked: 2026-12-07
+  source: "https://tmgron.github.io/MCM2027/dates"
 
 - id: isag-iii-2026
   name: "Interactions of Statistics and Geometry III"
@@ -4025,7 +4088,7 @@
   note: "The official page says the application deadline has passed but does not give its date. Registration is by invitation after selection; HCM researchers may request participation."
   deadlineStatus: unknown
   deadlines: []
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://math-events.uni-bonn.de/event/494/"
 # Added 2026-10-02 (research by area).
 
@@ -4067,7 +4130,7 @@
   note: "Pre-registration is closed according to the official page; no closing date is recorded."
   deadlineStatus: unknown
   deadlines: []
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://conferences.cirm-math.fr/3676.html"
 
 - id: bisp-2027
@@ -4093,7 +4156,7 @@
     - label: "Early registration"
       types: [registration]
       date: 2027-04-09
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.scss.tcd.ie/mimi.zhang/BISP2027/home.html"
 
 - id: gdrr-2027
@@ -4119,7 +4182,7 @@
     - label: "Early registration"
       types: [registration]
       date: 2027-04-09
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.scss.tcd.ie/mimi.zhang/GDRR2027/home.html"
 
 - id: isba-2028
@@ -4138,7 +4201,7 @@
   topics: [bayesian]
   description: "Biennial world meeting of the International Society for Bayesian Analysis, to be held at the Baird Center in downtown Milwaukee."
   deadlineStatus: unknown
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://bayesian.org/wp-content/uploads/2025/07/IB-2506.pdf"  # ISBA Bulletin June 2025, President's message
 
 - id: aistats-2027
@@ -4171,7 +4234,7 @@
       types: [submission]
       date: 2027-01-18
   note: "Workshops run May 3; the main conference runs May 4–6, 2027."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://virtual.aistats.org/Conferences/2027/Dates"
 
 - id: compstat-2028
@@ -4190,7 +4253,7 @@
   topics: [computational]
   description: "Biennial conference of the European Regional Section of the International Association for Statistical Computing (IASC), hosted by Palacký University Olomouc."
   deadlineStatus: unknown
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://compstat2026.org/announcements.php"
 
 - id: informs-aps-2027
@@ -4210,9 +4273,9 @@
   description: "Biennial conference of the INFORMS Applied Probability Society, hosted by Durham University Business School, with plenary, prize, invited and contributed sessions."
   deadlineStatus: published
   deadlines:
-    - label: "Invited session proposals"
+    - label: "Invited session proposals (extended)"
       types: [proposal]
-      date: 2026-12-01
+      date: 2026-12-04
     - label: "Contributed abstracts"
       types: [submission]
       date: 2027-02-01
@@ -4222,7 +4285,7 @@
     - label: "Early registration"
       types: [registration]
       date: 2027-04-30
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://informs-aps.webspace.durham.ac.uk/key-dates/"
 
 - id: algstat-2027
@@ -4245,7 +4308,10 @@
     - label: "Financial support application"
       types: [funding]
       date: 2026-11-30
-  checked: 2026-11-30
+    - label: "Contributed talk abstracts"
+      types: [submission]
+      date: 2027-01-15
+  checked: 2026-12-07
   source: "https://algebraicstatistics.org/2027/"
 
 - id: itise-2027
@@ -4271,7 +4337,7 @@
     - label: "Paper or abstract submission"
       types: [submission]
       date: 2027-01-15
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://itise.ugr.es/"
 
 - id: isf-2027
@@ -4308,7 +4374,7 @@
       types: [registration]
       date: 2027-05-23
       tentative: true
-  note: "The organiser's October 30 announcement explicitly confirms the 2027 year for session proposals, travel awards and abstracts. The April 25 author-registration date omits the year; 2027 is inferred. Early registration is advertised as May 24 in that announcement, while the previously checked fee page said before May 24; May 23 is retained as the tentative last eligible day. The registration page returned an access challenge on November 30, so this discrepancy remains unresolved."
+  note: "The organiser's October 30 announcement explicitly confirms the 2027 year for session proposals, travel awards and abstracts. The April 25 author-registration date omits the year; 2027 is inferred. Early registration is advertised as May 24 in that announcement, while the previously checked fee page said before May 24; May 23 is retained as the tentative last eligible day. The registration page returned an access challenge on December 7, so this discrepancy remains unresolved."
   checked: 2026-11-30
   source: "https://isf.forecasters.org/"
 
@@ -4328,7 +4394,7 @@
   topics: [general]  # nonparametric statistics
   description: "Biennial conference of the International Society for NonParametric Statistics, to be hosted by Bocconi University."
   deadlineStatus: unknown
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.isnps.org/conferences.html"
 
 - id: bayes-pharma-2026
@@ -4371,7 +4437,7 @@
   topics: [bayesian]
   description: "Annual seminar on Bayesian econometrics, hosted in 2027 by Erasmus University Rotterdam."
   deadlineStatus: unknown
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://esobe.org/"
 
 - id: mcqmc-2028
@@ -4390,7 +4456,7 @@
   topics: [computational, probability]
   description: "Biennial conference on Monte Carlo and quasi-Monte Carlo methods, to be held at Technische Universität Chemnitz."
   deadlineStatus: unknown
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://maths.ed.ac.uk/mcqmc-2026/mcqmc2028"
 
 - id: asmda-2027
@@ -4413,7 +4479,7 @@
     - label: "Abstract submission (1st stream, extended)"
       types: [submission]
       date: 2026-12-20
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "http://www.asmda.es/"
 
 - id: enbis-spring-2027
@@ -4446,7 +4512,7 @@
       types: [registration]
       date: 2027-03-29
   note: "Submission and registration are open. The current call gives February 15 for abstracts, and the registration page gives January 11 for Knowledge Fund applications and March 15 for early fees; these replace the previously listed March 21, March 6 and February 28 dates, respectively."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://conferences.enbis.org/event/93/registrations/"
 
 - id: enbis-27
@@ -4466,7 +4532,7 @@
   description: "Annual ENBIS conference on business and industrial statistics, hosted by Universitat Politècnica de Catalunya at the Barcelona School of Industrial Engineering."
   deadlineStatus: unknown
   note: "Pre-conference courses are on August 31 and post-conference courses on September 4; the main conference runs September 1–3, 2027."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://enbis.org/enbis-27-conference/"
 
 - id: acic-2027
@@ -4498,7 +4564,7 @@
     - label: "Early registration"
       types: [registration]
       date: 2027-01-11
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://sci-info.org/annual-meeting/submissions/"
 
 - id: eurocim-2027
@@ -4522,7 +4588,7 @@
       types: [submission]
       date: 2027-01-16
   note: "Pre-conference courses are on April 13; the main conference runs April 14–16, 2027."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://eurocim.org/paris-2027"
 
 - id: ntts-2027
@@ -4548,7 +4614,7 @@
     - label: "Registration"
       types: [registration]
       date: 2027-02-15
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://cros.ec.europa.eu/ntts2027"
 
 - id: imps-2027
@@ -4568,7 +4634,7 @@
   description: "Annual meeting of the Psychometric Society on statistical and psychometric methodology for behavioural data, held at the University of British Columbia."
   deadlineStatus: unknown
   note: "Short courses take place on July 19; the main meeting runs July 20–23, 2027."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.psychometricsociety.org/imps-2027"
 
 # ============================ International series: applied statistics ============================
@@ -4597,7 +4663,7 @@
     - label: "Poster abstracts"
       types: [submission]
       date: 2027-02-05
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://psiweb.org/conferences/about-the-conference/abstract-submissions/"
 
 - id: efspi-regulatory-workshop-2027
@@ -4619,7 +4685,7 @@
   deadlineStatus: not-announced
   deadlines: []  # "Not available yet"
   note: "The official announcement gives September 15–16, with a possible extension to September 17, 2027. The end date and participation format are provisional; programme, registration and deadlines are not yet available."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://efspieurope.github.io/workshop/2027.html"
 
 - id: sct-2027
@@ -4660,7 +4726,7 @@
     - label: "David Sackett Trial of the Year nominations"
       types: [other]
       date: 2027-01-04
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.sctweb.org/meeting/index.cfm"
 
 - id: sct-2028
@@ -4680,7 +4746,7 @@
   description: "Annual meeting of the Society for Clinical Trials on the design, conduct and analysis of clinical trials."
   deadlineStatus: unknown
   deadlines: []
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.sctweb.org/"
 
 - id: smpgd-2027
@@ -4700,13 +4766,13 @@
   description: "Yearly European workshop (since 2003) on statistical methods for high-throughput genomic and post-genomic data."
   deadlineStatus: published
   deadlines:
-    - label: "Abstract submission"
+    - label: "Abstract submission (extended)"
       types: [submission]
-      date: 2026-12-11
+      date: 2026-12-15
     - label: "Registration (free, mandatory)"
       types: [registration]
       date: 2027-01-15
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://smpgd2027.sciencesconf.org/"
 
 - id: unece-sde-2026
@@ -4769,7 +4835,7 @@
       types: [submission, funding]
       date: 2027-04-30
   note: "Travel and stay grant interest is due with abstracts by January 12, 2027. Supporting documents are due before March 1, 2027; February 28 is the inferred last eligible day."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.europeansurveyresearch.org/conference/paris-2027/"
 
 - id: ftc-2026
@@ -4821,7 +4887,7 @@
     - label: "Posters-and-Beyond proposals"
       types: [proposal]
       date: 2027-03-15
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.causeweb.org/cause/uscots/uscots27/proposals"
 
 - id: mathsport-2027
@@ -4841,7 +4907,7 @@
   description: "Biennial international conference on mathematics, statistics and operational research in sport."
   deadlineStatus: unknown
   deadlines: []
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://mathsportinternational.com/conferences.html"
 
 - id: isbis-statfin-2026
@@ -4871,7 +4937,7 @@
       types: [registration]
       date: 2026-11-30
   note: "Short courses run December 7–8; conference sessions run December 9–11, 2026."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://statfin.cmi.ac.in/ISBIS2026/index.html"
 
 - id: ifc-data-science-2027
@@ -4898,7 +4964,7 @@
     - label: "Presentation slides"
       types: [submission]
       date: 2027-02-28
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.bis.org/events/20270323-5th-ifc-workshop-data-science-central-banking"
 
 - id: aapor-2027
@@ -4924,7 +4990,7 @@
     - label: "Abstract submission"
       types: [submission]
       date: 2026-11-15
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://aapor.org/aapor-2027-call-for-abstracts/"
 
 - id: iges-2026
@@ -4997,6 +5063,9 @@
     - label: "Abstract submission"
       types: [submission]
       date: 2027-01-22
+    - label: "Student grant applications"
+      types: [funding]
+      date: 2027-02-05
     - label: "Marriott City Center hotel block"
       types: [housing]
       date: 2027-03-12
@@ -5007,7 +5076,7 @@
       types: [housing]
       date: 2027-03-23
   note: "Registration closes in April 2027; the exact day has not been announced. Attendance is subject to the organiser's citizenship, residency and invitation requirements."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://dataworks.testscience.org/"
 
 - id: cdsm-2026
@@ -5051,7 +5120,7 @@
       types: [submission]
       date: 2026-10-15
       tentative: true
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://stat.ufl.edu/winter-workshop/2027-the-fast-and-the-curious-3-mixing-in-gainesville/"
 
 - id: gpsd-2027
@@ -5076,7 +5145,7 @@
       types: [submission]
       date: 2026-12-01
   source: "https://www.gpsd-2027.de/registration-submissions"
-  checked: 2026-11-30
+  checked: 2026-12-07
 
 - id: uk-easter-probability-2027
   name: "UK Easter Probability Meeting 2027"
@@ -5093,10 +5162,16 @@
   format: "in-person"
   topics: [probability]
   description: "Probability meeting at the University of Warwick with three mini-courses, invited research talks and contributed talks by early-career researchers."
-  deadlineStatus: unknown
-  deadlines: []
-  checked: 2026-11-30
-  source: "https://warwick.ac.uk/fac/sci/statistics/news/uk-easter-probability-meeting-2027/"
+  deadlineStatus: published
+  deadlines:
+    - label: "Early-career support and Maths Houses accommodation"
+      types: [funding, housing]
+      date: 2026-12-12
+    - label: "Registration (subject to capacity)"
+      types: [registration]
+      date: 2027-04-01
+  checked: 2026-12-07
+  source: "https://warwick.ac.uk/fac/sci/statistics/news/uk-easter-probability-meeting-2027/registration/"
 
 - id: icasp-2027
   name: "15th International Conference on Applications of Statistics and Probability in Civil Engineering"
@@ -5133,7 +5208,7 @@
     - label: "Standard registration closes"
       types: [registration]
       date: 2027-11-01
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.icasp15.com/"
 
 - id: wasa-2026
@@ -5181,7 +5256,7 @@
       types: [registration]
       date: 2026-11-30
   note: "Deadlines use Anywhere on Earth (AoE) time. Both paper tracks are non-archival."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://fsml-ims-workshop.org/"
 
 - id: orebro-econometrics-2026
@@ -5229,7 +5304,7 @@
   deadlineStatus: unknown
   deadlines: []
   note: "Abstract submissions are under review. Registration details have not yet been published."
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://fcsmconf.org/"
 
 - id: data-science-week-2026
@@ -5282,7 +5357,7 @@
     - label: "Registration"
       types: [registration]
       date: 2026-11-17
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.univda.it/bdai2026/important-dates/"
 
 - id: popdays-2027
@@ -5311,7 +5386,7 @@
     - label: "Regular registration"
       types: [registration]
       date: 2027-04-30
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://aisp-sis.com/popdays-2027/"
 
 - id: hdda-2027
@@ -5340,7 +5415,7 @@
     - label: "Presenting-author registration"
       types: [registration]
       date: 2027-06-30
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://hdda16.stat.unipd.it/important-dates/"
 
 # Added 2026-11-23 after review of official society and organiser announcements.
@@ -5366,7 +5441,7 @@
     - label: "Registration closes"
       types: [registration]
       date: 2026-11-29
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://swim-workshop.de/2026.html"
 
 - id: sae-2027
@@ -5396,7 +5471,7 @@
     - label: "Optional full papers for proceedings"
       types: [submission]
       date: 2027-05-01
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://sae2027.huemed-univ.edu.vn/?p=home"
 
 - id: eysm-2027
@@ -5416,7 +5491,7 @@
   description: "Bernoulli Society meeting for young statisticians, hosted at Imperial College London in collaboration with the University of Leicester; the 2027 edition marks the meeting's 50th anniversary."
   deadlineStatus: unknown
   deadlines: []
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://eysm2027.org/"
 
 - id: iass-iaos-2027
@@ -5436,28 +5511,29 @@
   description: "Joint IASS and IAOS conference at the University of Botswana on trust and innovation in survey and official statistics; a satellite meeting of the 2027 ISI World Statistics Congress."
   deadlineStatus: unknown
   deadlines: []
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://conferences.ub.bw/index.php/IASS-IAOS/IASS-IAOS-2027/index"
 
 - id: clatse-2027
   name: "17th Latin American Congress of Statistical Societies"
   acronym: "XVII CLATSE"
-  start: 2027-11-05
-  end: 2027-11-09
+  start: 2027-11-02
+  end: 2027-11-05
   city: "Ushuaia"
   country: "Argentina"
   countryCode: "AR"
   region: "Latin America"
   lat: -54.80
   lon: -68.30
-  url: "https://www.s-a-e.org.ar/"
-  format: "in-person" # format inferred from the announced Ushuaia location
+  url: "https://www.clatse2027.com/"
+  format: "hybrid"
   topics: [general]
   description: "Latin American congress of statistical societies, announced by the Argentine Statistical Society for Ushuaia in November 2027."
-  deadlineStatus: unknown
+  deadlineStatus: not-announced
   deadlines: []
-  checked: 2026-11-30
-  source: "https://www.s-a-e.org.ar/"
+  note: "The conference website and the SAE announcement dated December 2 confirm November 2–5, 2027, at UNTDF in Ushuaia; an older SAE agenda still lists November 5–9. The meeting is primarily in person, with some hybrid activities. Submission and registration dates are to be announced."
+  checked: 2026-12-07
+  source: "https://www.clatse2027.com/"
 
 # Added 2026-11-30 after review of official society and organiser announcements.
 
@@ -5476,10 +5552,25 @@
   format: "in-person" # format inferred from the University of Porto venue
   topics: [general]
   description: "ENBES workshop on establishment and business statistics, hosted by the School of Economics and Management of the University of Porto."
-  note: "The organisers will publish key dates, registration details and the call for papers later."
-  deadlineStatus: not-announced
-  deadlines: []
-  checked: 2026-11-30
+  note: "Participation is by application and selection; the abstract and participation form are due together on March 31, 2027."
+  deadlineStatus: published
+  deadlines:
+    - label: "Special session proposals"
+      types: [proposal]
+      date: 2027-02-01
+    - label: "Abstract submission and application to participate"
+      types: [submission, registration]
+      date: 2027-03-31
+    - label: "Presenter confirmation"
+      types: [other]
+      date: 2027-05-03
+    - label: "Draft papers"
+      types: [submission]
+      date: 2027-07-29
+    - label: "Presentation slides"
+      types: [other]
+      date: 2027-08-27
+  checked: 2026-12-07
   source: "https://sites.google.com/enbes.org/home/home/eesw27"
 
 - id: bayesian-actors-2027
@@ -5500,7 +5591,7 @@
   note: "Registration is required; contact the organisers. No closing date is published."
   deadlineStatus: unknown
   deadlines: []
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.cas.lmu.de/en/events/event/bayesian-actors-from-experimental-design-to-optimization-2f39d692.html"
 
 - id: gsu-biostat-2027
@@ -5525,7 +5616,7 @@
       types: [submission]
       date: 2027-04-30
       tentative: true
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://math.gsu.edu/yichuan/2027Workshop/registration.html"
 
 - id: fenstats-statistical-week-2027
@@ -5546,5 +5637,143 @@
   note: "Dates and venue are confirmed in the FENStatS announcement; submission and registration deadlines are not specified."
   deadlineStatus: unknown
   deadlines: []
-  checked: 2026-11-30
+  checked: 2026-12-07
   source: "https://www.fenstats.eu/newsletter_2026_Q3"
+
+- id: math4ai-2027
+  name: "Mathematics for AI Conference"
+  acronym: "Math4AI 2027"
+  start: 2027-04-12
+  end: 2027-04-16
+  city: "Santiago"
+  country: "Chile"
+  countryCode: "CL"
+  region: "Latin America"
+  lat: -33.46
+  lon: -70.66
+  url: "https://matham.math.cnrs.fr/2026/07/math4ai/"
+  format: "in-person" # format inferred from the official venue
+  topics: [computational, data-science]
+  description: "CNRS FRA MATH-Americas conference on mathematical foundations of artificial intelligence at the Faculty of Physical and Mathematical Sciences, Universidad de Chile."
+  note: "The registration payment link will be available later. Registration grants cover the fee only and require an accepted presentation."
+  deadlineStatus: published
+  deadlines:
+    - label: "Poster abstracts"
+      types: [submission]
+      date: 2027-01-05
+    - label: "Registration grant applications"
+      types: [funding]
+      date: 2027-01-05
+    - label: "Early registration"
+      types: [registration]
+      date: 2027-01-15
+    - label: "Regular and student registration"
+      types: [registration]
+      date: 2027-03-05
+  checked: 2026-12-07
+  source: "https://matham.math.cnrs.fr/2026/07/math4ai/"
+
+- id: bmss-iii-2026
+  name: "Bayesian Methods for the Social Sciences III"
+  acronym: "BMSS III"
+  start: 2026-12-09
+  end: 2026-12-11
+  city: "Dublin"
+  country: "Ireland"
+  countryCode: "IE"
+  region: "Europe"
+  lat: 53.35
+  lon: -6.26
+  url: "https://bayesforshs3.sciencesconf.org/"
+  format: "in-person" # format inferred from the official venue
+  topics: [bayesian, general]
+  description: "ISBA-endorsed workshop at University College Dublin on Bayesian methods for the social sciences, with tutorials on December 9 and research talks and posters on December 10–11."
+  note: "Registration is closed according to the organiser; its closing date is not recorded."
+  deadlineStatus: published
+  deadlines:
+    - label: "Poster abstracts"
+      types: [submission]
+      date: 2026-10-26
+  checked: 2026-12-07
+  source: "https://bayesforshs3.sciencesconf.org/"
+
+- id: leman-th-2027
+  name: "Lausanne Event on Machine Learning and Neural Network Theory"
+  acronym: "LEMAN-TH 2027"
+  start: 2027-05-03
+  end: 2027-05-07
+  city: "Lausanne"
+  country: "Switzerland"
+  countryCode: "CH"
+  region: "Europe"
+  lat: 46.52
+  lon: 6.63
+  url: "https://bernoulli.epfl.ch/programs/leman-th-2027-lausanne-event-on-machine-learning-and-neural-network-theory-4th-edition/"
+  format: "in-person" # format inferred from the official venue
+  topics: [computational, data-science]
+  description: "Fourth LEMAN-TH workshop on machine learning and neural network theory, hosted by the Bernoulli Center at EPFL."
+  deadlineStatus: unknown
+  deadlines: []
+  checked: 2026-12-07
+  source: "https://bernoulli.epfl.ch/programs/leman-th-2027-lausanne-event-on-machine-learning-and-neural-network-theory-4th-edition/"
+
+- id: stochastic-dynamics-sms-2027
+  name: "Stochastic Dynamics and Related Fields / Swiss Mathematical Society Spring Meeting"
+  acronym: null
+  start: 2027-04-26
+  end: 2027-04-30
+  city: "Lausanne"
+  country: "Switzerland"
+  countryCode: "CH"
+  region: "Europe"
+  lat: 46.52
+  lon: 6.63
+  url: "https://bernoulli.epfl.ch/programs/swiss-mathematical-society-spring-meeting-2027-with-associated-workshops-stochastic-dynamics-related-topics/"
+  format: "in-person" # format inferred from the official venue
+  topics: [probability]
+  description: "Four-day workshop on stochastic dynamics at EPFL, followed by the Swiss Mathematical Society Spring Meeting on April 30."
+  deadlineStatus: unknown
+  deadlines: []
+  checked: 2026-12-07
+  source: "https://bernoulli.epfl.ch/programs/swiss-mathematical-society-spring-meeting-2027-with-associated-workshops-stochastic-dynamics-related-topics/"
+
+- id: infinite-dimensional-inference-2027
+  name: "Statistical Inference and Computation in Infinite-Dimensional Models"
+  acronym: null
+  start: 2027-08-23
+  end: 2027-09-03
+  city: "Lausanne"
+  country: "Switzerland"
+  countryCode: "CH"
+  region: "Europe"
+  lat: 46.52
+  lon: 6.63
+  url: "https://bernoulli.epfl.ch/programs/statistical-inference-computation-in-infinite-dimensional-models/"
+  format: "in-person" # format inferred from the official venue
+  topics: [general, probability, computational]
+  description: "Bernoulli Center programme at EPFL bringing together statistics, probability, applied analysis and computation in infinite-dimensional settings."
+  deadlineStatus: unknown
+  deadlines: []
+  checked: 2026-12-07
+  source: "https://bernoulli.epfl.ch/programs/statistical-inference-computation-in-infinite-dimensional-models/"
+
+- id: iase-2027
+  name: "IASE Conference 2027"
+  acronym: "IASE 2027"
+  start: 2027-07-06
+  end: 2027-07-08
+  city: "Harare"
+  country: "Zimbabwe"
+  countryCode: "ZW"
+  region: "Africa"
+  lat: -17.83
+  lon: 31.05
+  url: "https://www.isi-next.org/conferences/isi-wsc2027/satellite-meetings/"
+  format: "in-person" # format inferred from the official venue
+  topics: [general]
+  description: "International Association for Statistical Education satellite conference of the ISI World Statistics Congress, at the Department of Mathematics and Computational Sciences, University of Zimbabwe."
+  note: "The ISI satellite-meetings calendar confirms the dates and host. A dedicated conference website is still to be announced; no submission or registration deadlines are recorded."
+  deadlineStatus: unknown
+  deadlines: []
+  checked: 2026-12-07
+  source: "https://www.isi-next.org/conferences/isi-wsc2027/satellite-meetings/"
