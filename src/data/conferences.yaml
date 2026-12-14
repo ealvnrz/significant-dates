@@ -4395,8 +4395,8 @@
       types: [registration]
       date: 2027-05-23
       tentative: true
-  note: "The organiser's October 30 announcement explicitly confirms the 2027 year for session proposals, travel awards and abstracts. The April 25 author-registration date omits the year; 2027 is inferred. Early registration is advertised as May 24 in that announcement, while the previously checked fee page said before May 24; May 23 is retained as the tentative last eligible day. The registration page returned an access challenge on December 7 and 14, so this discrepancy remains unresolved."
-  checked: 2026-11-30
+  note: "The organiser's October 30 announcement explicitly confirms the 2027 year for session proposals, travel awards and abstracts. The April 25 author-registration date omits the year; 2027 is inferred. Early registration is advertised as May 24 in that announcement, while the previously checked fee page said before May 24; May 23 is retained as the tentative last eligible day. The registration page was read again on December 14 after access recovered; it still says before May 24, so this discrepancy remains unresolved."
+  checked: 2026-12-14
   source: "https://isf.forecasters.org/"
 
 - id: isnps-2028
