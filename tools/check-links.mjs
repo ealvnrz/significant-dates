@@ -1,6 +1,6 @@
 // Maintenance check for src/data/conferences.yaml, run weekly by .github/workflows/check.yml
 // (or by hand with `npm run check:links`). For upcoming meetings it reports:
-//   - `url` / `source` links that no longer answer,
+//   - website, source and note links that no longer answer,
 //   - entries whose `checked` date is older than STALE_DAYS,
 //   - deadlines in the next 14 days, as a reminder to confirm them.
 // Prints Markdown. The final check exits 1 if any link is broken or unresolved.
@@ -37,7 +37,7 @@ const title = (e) => e.acronym ?? e.name;
 // url -> meetings that use it
 const links = new Map();
 for (const e of upcoming) {
-  for (const url of new Set([e.url, e.source].filter(Boolean))) links.set(url, [...(links.get(url) ?? []), title(e)]);
+  for (const url of new Set([e.url, e.source, e.noteLink?.url].filter(Boolean))) links.set(url, [...(links.get(url) ?? []), title(e)]);
 }
 
 let results = [];

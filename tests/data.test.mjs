@@ -9,6 +9,17 @@ const validate = entry => validateEntries([entry], '2026-10-05');
 test('the complete catalogue conforms to the same schema as the build', async () => {
   assert.ok((await loadEntries()).length > 0);
 });
+test('a note link supplements the website and source and needs a label and an HTTPS URL', () => {
+  const noteLink = { label: 'Contact the organisers', url: 'https://example.org/#contact' };
+  const entry = { ...base, note: 'Ask about grants.', noteLink };
+  const [parsed] = validate(entry);
+  assert.deepEqual(parsed.noteLink, noteLink);
+  assert.equal(parsed.url, base.url);
+  assert.equal(parsed.source, base.source);
+  assert.throws(() => validate({ ...base, noteLink }));
+  assert.throws(() => validate({ ...entry, noteLink: { ...noteLink, label: ' ' } }));
+  assert.throws(() => validate({ ...entry, noteLink: { ...noteLink, url: 'javascript:void(0)' } }));
+});
 test('invalid literal dates cannot silently roll into the next month', () => {
   assert.throws(() => validate({ ...base, start: '2027-02-30' }));
 });

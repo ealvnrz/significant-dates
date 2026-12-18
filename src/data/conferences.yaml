@@ -12,6 +12,7 @@
 # not-announced (only with explicit official evidence explained in `note`).
 # Each deadline has one or more `types`: submission, registration, proposal, funding, housing, other.
 # `note` = a caveat shown to visitors in the meeting's details.
+# `noteLink` = an optional official resource linked at the end of the note.
 # ----------------------------------------------------------------------------
 
 # ============================ Spatial / environmental ============================
@@ -3262,7 +3263,11 @@
   description: "Annual workshop fostering discussion of statistical methodology in the pharmaceutical industry, held at the Renaissance Hotel, Carmel, Indiana."
   deadlineStatus: unknown
   deadlines: []
-  note: "Registration is scheduled to open in February 2027. The abstracts page lists March 31 without identifying the edition. The student travel grant page returned a 404 on December 18, 2026."
+  # Recheck the Student Travel Grant menu item at https://mbswonline.com/?page_id=2578
+  note: "Registration is scheduled to open in February 2027. The abstracts page lists March 31 without identifying the edition. The student travel grant page returned a 404 on December 18, 2026. The 2027 grant application form and deadline remain unverified."
+  noteLink:
+    label: "Contact MBSW about student travel grants"
+    url: "https://mbswonline.com/#contact"
   checked: 2026-12-18
   source: "https://mbswonline.com/"
 
@@ -4951,6 +4956,10 @@
     - label: "Posters-and-Beyond proposals"
       types: [proposal]
       date: 2027-03-15
+  note: "The CAUSE conference and proposal pages timed out on December 18, 2026. The Research Satellite organisers confirm a January 25, 2027 deadline for proposals. The other dates were last verified on December 14, 2026."
+  noteLink:
+    label: "Research Satellite call on ASA Connect"
+    url: "https://community.amstat.org/discussion/call-for-proposals-research-satellite-conference-at-uscots-2027"
   checked: 2026-12-14
   source: "https://www.causeweb.org/cause/uscots/uscots27/proposals"
 

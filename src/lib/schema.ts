@@ -57,6 +57,10 @@ export const conferenceSchema = z
       description: z.string().nullish(),
       /** A caveat shown to visitors, e.g. "Submission expected around December". */
       note: z.string().nullish(),
+      noteLink: z.object({
+        label: z.string().trim().min(1),
+        url: z.url({ protocol: /^https$/ }),
+      }).optional(),
       deadlineStatus: z.enum(DEADLINE_STATUSES),
       deadlines: z
         .array(
@@ -75,6 +79,9 @@ export const conferenceSchema = z
       source: z.url(),
     })
     .superRefine((c, ctx) => {
+      if (c.noteLink && !c.note?.trim()) {
+        ctx.addIssue({ code: 'custom', path: ['noteLink'], message: 'a note link requires a note' });
+      }
       if ((c.deadlineStatus === 'published') !== (c.deadlines.length > 0)) {
         ctx.addIssue({ code: 'custom', path: ['deadlineStatus'], message: 'use published exactly when deadlines are recorded' });
       }
